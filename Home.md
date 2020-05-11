@@ -1,0 +1,2 @@
+Welcome to the study_IT wiki!
+![](https://cn.bing.com/th?id=OHR.OldPatriarchTree_ZH-CN8818146190_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)![](https://images.gitee.com/uploads/images/2020/0511/173651_5373c895_4932560.png)
